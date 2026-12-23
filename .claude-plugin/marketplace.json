@@ -13,7 +13,7 @@
       "description": "Shared engineering skills: React, Next.js, testing, Fastify, architecture, Drizzle, PostgreSQL, Zod, TypeScript, security and Mermaid.",
       "source": {
         "source": "git-subdir",
-        "url": "Racot86/dev-digest-ai-marketplace",
+        "url": "https://github.com/Racot86/dev-digest-ai-marketplace.git",
         "path": "plugins/engineering-paved-path",
         "ref": "engineering-paved-path--v1.0.0",
         "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
@@ -24,7 +24,7 @@
       "description": "Read-only researcher agent for finding facts in a repository or on the web.",
       "source": {
         "source": "git-subdir",
-        "url": "Racot86/dev-digest-ai-marketplace",
+        "url": "https://github.com/Racot86/dev-digest-ai-marketplace.git",
         "path": "plugins/research-tools",
         "ref": "research-tools--v1.0.0",
         "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
@@ -35,7 +35,7 @@
       "description": "Read-only architecture reviewer that checks a change against the repository's own architecture rules.",
       "source": {
         "source": "git-subdir",
-        "url": "Racot86/dev-digest-ai-marketplace",
+        "url": "https://github.com/Racot86/dev-digest-ai-marketplace.git",
         "path": "plugins/architecture-review",
         "ref": "architecture-review--v1.0.0",
         "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
@@ -46,7 +46,7 @@
       "description": "Spec-driven development workflow: spec, plan, implement, verify, review and retro.",
       "source": {
         "source": "git-subdir",
-        "url": "Racot86/dev-digest-ai-marketplace",
+        "url": "https://github.com/Racot86/dev-digest-ai-marketplace.git",
         "path": "plugins/sdd-engineering",
         "ref": "sdd-engineering--v1.0.0",
         "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
