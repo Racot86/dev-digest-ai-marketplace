@@ -1,0 +1,32 @@
+{
+  "name": "dev-digest-ai-marketplace",
+  "owner": {
+    "name": "Racot86",
+    "url": "https://github.com/Racot86"
+  },
+  "metadata": {
+    "description": "Team marketplace for the DevDigest engineering harness."
+  },
+  "plugins": [
+    {
+      "name": "engineering-paved-path",
+      "source": "./plugins/engineering-paved-path",
+      "description": "Shared engineering skills: React, Next.js, testing, Fastify, architecture, Drizzle, PostgreSQL, Zod, TypeScript, security and Mermaid."
+    },
+    {
+      "name": "research-tools",
+      "source": "./plugins/research-tools",
+      "description": "Read-only researcher agent for finding facts in a repository or on the web."
+    },
+    {
+      "name": "architecture-review",
+      "source": "./plugins/architecture-review",
+      "description": "Read-only architecture reviewer that checks a change against the repository's own architecture rules."
+    },
+    {
+      "name": "sdd-engineering",
+      "source": "./plugins/sdd-engineering",
+      "description": "Spec-driven development workflow: spec, plan, implement, verify, review and retro."
+    }
+  ]
+}

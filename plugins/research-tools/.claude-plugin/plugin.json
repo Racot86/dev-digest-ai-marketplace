@@ -1,0 +1,15 @@
+{
+  "name": "research-tools",
+  "version": "1.0.0",
+  "description": "Read-only researcher agent for finding facts in a repository or on the web.",
+  "author": {
+    "name": "Racot86",
+    "url": "https://github.com/Racot86"
+  },
+  "repository": "https://github.com/Racot86/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "read-only"
+  ]
+}
