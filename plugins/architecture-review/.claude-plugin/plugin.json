@@ -1,0 +1,21 @@
+{
+  "name": "architecture-review",
+  "version": "1.0.0",
+  "description": "Read-only architecture reviewer that checks a change against the repository's own architecture rules.",
+  "author": {
+    "name": "Racot86",
+    "url": "https://github.com/Racot86"
+  },
+  "repository": "https://github.com/Racot86/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "review"
+  ],
+  "dependencies": [
+    {
+      "name": "engineering-paved-path",
+      "version": "^1.0.0"
+    }
+  ]
+}

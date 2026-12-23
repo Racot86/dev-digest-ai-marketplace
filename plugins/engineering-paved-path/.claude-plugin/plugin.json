@@ -1,0 +1,17 @@
+{
+  "name": "engineering-paved-path",
+  "version": "1.0.0",
+  "description": "Shared engineering skills: React, Next.js, testing, Fastify, architecture, Drizzle, PostgreSQL, Zod, TypeScript, security and Mermaid.",
+  "author": {
+    "name": "Racot86",
+    "url": "https://github.com/Racot86"
+  },
+  "repository": "https://github.com/Racot86/dev-digest-ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "testing",
+    "architecture",
+    "security"
+  ]
+}
