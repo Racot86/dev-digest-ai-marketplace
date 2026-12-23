@@ -1,32 +1,56 @@
 {
-  "name": "dev-digest-ai-marketplace",
+  "name": "dev-digest-ai-marketplace-stable",
   "owner": {
     "name": "Racot86",
     "url": "https://github.com/Racot86"
   },
   "metadata": {
-    "description": "Team marketplace for the DevDigest engineering harness."
+    "description": "Stable channel: plugins pinned to release tags."
   },
   "plugins": [
     {
       "name": "engineering-paved-path",
-      "source": "./plugins/engineering-paved-path",
-      "description": "Shared engineering skills: React, Next.js, testing, Fastify, architecture, Drizzle, PostgreSQL, Zod, TypeScript, security and Mermaid."
+      "description": "Shared engineering skills: React, Next.js, testing, Fastify, architecture, Drizzle, PostgreSQL, Zod, TypeScript, security and Mermaid.",
+      "source": {
+        "source": "git-subdir",
+        "url": "Racot86/dev-digest-ai-marketplace",
+        "path": "plugins/engineering-paved-path",
+        "ref": "engineering-paved-path--v1.0.0",
+        "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
+      }
     },
     {
       "name": "research-tools",
-      "source": "./plugins/research-tools",
-      "description": "Read-only researcher agent for finding facts in a repository or on the web."
+      "description": "Read-only researcher agent for finding facts in a repository or on the web.",
+      "source": {
+        "source": "git-subdir",
+        "url": "Racot86/dev-digest-ai-marketplace",
+        "path": "plugins/research-tools",
+        "ref": "research-tools--v1.0.0",
+        "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
+      }
     },
     {
       "name": "architecture-review",
-      "source": "./plugins/architecture-review",
-      "description": "Read-only architecture reviewer that checks a change against the repository's own architecture rules."
+      "description": "Read-only architecture reviewer that checks a change against the repository's own architecture rules.",
+      "source": {
+        "source": "git-subdir",
+        "url": "Racot86/dev-digest-ai-marketplace",
+        "path": "plugins/architecture-review",
+        "ref": "architecture-review--v1.0.0",
+        "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
+      }
     },
     {
       "name": "sdd-engineering",
-      "source": "./plugins/sdd-engineering",
-      "description": "Spec-driven development workflow: spec, plan, implement, verify, review and retro."
+      "description": "Spec-driven development workflow: spec, plan, implement, verify, review and retro.",
+      "source": {
+        "source": "git-subdir",
+        "url": "Racot86/dev-digest-ai-marketplace",
+        "path": "plugins/sdd-engineering",
+        "ref": "sdd-engineering--v1.0.0",
+        "sha": "a7edbc76275361f4009c762bc02359d22ee4062e"
+      }
     }
   ]
 }
