@@ -118,3 +118,20 @@ git diff --stat <plugin>--v1.0.0 -- plugins/<plugin>   # expect no difference
 > wins over a newer tag in the range, and this has not been tested here. After switching, check the
 > versions in `claude plugin list`. If a dependency is newer than pinned, fix forward, or delete the
 > bad tag from the remote and reinstall.
+
+## Rehearsal record: 2026-12-23
+
+Project: [devdigest-ci-demo](https://github.com/Racot86/devdigest-ci-demo), Claude Code 2.1.337, project scope.
+
+1. Installed 1.0.0 from the main channel and ran spec, plan, `run-plan` and retro (review gate and plan
+   verifier passed, 10/10 tests).
+2. Released 1.1.0; `marketplace update` + `plugin update` moved the project to `sdd-engineering` 1.1.0. A plain
+   spec request was delegated to `spec-creator` and the spec had a `## Requirement coverage` table.
+3. Returned to stable: `uninstall`, `prune`, `marketplace remove`, `marketplace add ...#stable`, `install`.
+   `claude plugin list --json` and the session trace showed `sdd-engineering` 1.0.0. Dependencies are listed as
+   `1.0.0-a7edbc762753` (version plus pinned commit).
+4. Project files (specs, plans, retro ledger, code) were untouched. The plugins keep no data of their own.
+5. Smoke eval on tag `sdd-engineering--v1.0.0`: 3/3 cases passed.
+
+The smoke cases are the 1.1.0 versions of those three prompts, which name the agent: 1.0.0 does not delegate a
+plain spec request (see `COST-BASELINE.md`).
