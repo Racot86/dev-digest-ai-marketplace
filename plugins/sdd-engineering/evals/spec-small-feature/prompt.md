@@ -7,7 +7,7 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Agent, Write, Edit]
 ---
 
-I need a specification, not code, for a small feature of our to-do list web app: a "Clear completed"
+Use the sdd-engineering:spec-creator agent. I need a specification, not code, for a small feature of our to-do list web app: a "Clear completed"
 button that removes all completed tasks after the user confirms. Removed tasks cannot be restored,
 the button is disabled when there are no completed tasks, and nothing else is in scope.
 Save the spec to specs/clear-completed.md. Don't ask me questions; record any open points in the spec.

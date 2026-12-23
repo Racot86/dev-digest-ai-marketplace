@@ -7,5 +7,5 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Agent, Write]
 ---
 
-The clear-completed spec in specs/ is approved. Write the implementation plan for it to
+Use the sdd-engineering:implementation-planner agent. The clear-completed spec in specs/ is approved. Write the implementation plan for it to
 docs/plans/clear-completed.md, single-agent mode. Plan only, no code.
