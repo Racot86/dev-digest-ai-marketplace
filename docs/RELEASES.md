@@ -54,13 +54,19 @@ A second catalog on the `stable` branch, named `dev-digest-ai-marketplace-stable
   "name": "sdd-engineering",
   "source": {
     "source": "git-subdir",
-    "url": "Racot86/dev-digest-ai-marketplace",
+    "url": "https://github.com/Racot86/dev-digest-ai-marketplace.git",
     "path": "plugins/sdd-engineering",
     "ref": "sdd-engineering--v1.0.0",
     "sha": "<full 40-character commit SHA>"
   }
 }
 ```
+
+Keep `url` as a full HTTPS address. The `owner/repo` shorthand is cloned over SSH for `git-subdir` sources and
+fails on a machine without a GitHub SSH key (found in the first rollback rehearsal).
+
+Smoke test after switching: the `spec-small-feature`, `plan-from-existing-spec` and `unrelated-request` eval
+cases against the pinned release tag.
 
 ### Create or move it
 

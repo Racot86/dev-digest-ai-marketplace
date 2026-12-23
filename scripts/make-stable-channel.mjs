@@ -11,7 +11,8 @@ import { execFileSync } from 'node:child_process';
 import { writeFileSync } from 'node:fs';
 import { ROOT, loadMarketplace } from './lib/repo.mjs';
 
-const REPOSITORY = 'Racot86/dev-digest-ai-marketplace';
+// A full HTTPS URL: the owner/repo shorthand is cloned over SSH and fails without a GitHub SSH key.
+const REPOSITORY = 'https://github.com/Racot86/dev-digest-ai-marketplace.git';
 
 function exit(message) {
   console.error(`✘ ${message}`);
