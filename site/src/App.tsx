@@ -38,7 +38,10 @@ export function App() {
   const catalog = useAsync(loadCatalog, 'catalog');
   const path = route.join('/');
 
-  useEffect(() => window.scrollTo(0, 0), [path]);
+  useEffect(() => {
+    // Braces matter: scrollTo can return a promise, which React would call as a cleanup function.
+    window.scrollTo(0, 0);
+  }, [path]);
 
   return (
     <>
